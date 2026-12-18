@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# MySQL Workbench backups and lock files
+*.mwb.bak
+*.mwb.beforefix
+*.mwb~
+lock
+
+# Local credentials / config
+.env
+*.cnf
+my.ini
+
+# Dumps that may contain real data
+*.dump
+dump*.sql
+backup*/
